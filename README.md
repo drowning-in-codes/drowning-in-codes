@@ -50,11 +50,11 @@
     
 ## Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [【年终盘点】还有哪些持续火热的Agent](https://www.sekyoro.top/2026/12/26/%E3%80%90%E5%B9%B4%E7%BB%88%E7%9B%98%E7%82%B9%E3%80%91%E8%BF%98%E6%9C%89%E5%93%AA%E4%BA%9B%E6%8C%81%E7%BB%AD%E7%81%AB%E7%83%AD%E7%9A%84Agent/)
 - [获取公众号历史文章：从微信读书开始](https://www.sekyoro.top/2026/10/11/%E8%8E%B7%E5%8F%96%E5%85%AC%E4%BC%97%E5%8F%B7%E5%8E%86%E5%8F%B2%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BB%8E%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6%E5%BC%80%E5%A7%8B/)
 - [Gradle入门与使用](https://www.sekyoro.top/2026/06/24/Gradle%E5%85%A5%E9%97%A8%E4%B8%8E%E4%BD%BF%E7%94%A8/)
 - [Agent从入门到开发](https://www.sekyoro.top/2026/06/17/Agent%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E5%BC%80%E5%8F%91/)
 - [从自动化测试到游戏脚本:使用Maafw开发](https://www.sekyoro.top/2026/06/04/%E4%BB%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95%E5%88%B0%E6%B8%B8%E6%88%8F%E8%84%9A%E6%9C%AC-%E4%BD%BF%E7%94%A8Maafw%E5%BC%80%E5%8F%91/)
-- [Claude Code 实战](https://www.sekyoro.top/2026/05/27/Claude-Code-%E5%AE%9E%E6%88%98/)
 <!-- BLOG-POST-LIST:END -->
 
 <img src="./github-metrics.svg"/><img src="./metrics.plugin.anilist.svg"/>
